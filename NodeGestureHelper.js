@@ -34,11 +34,15 @@ Module.register("MMM-GestureControl", {
 
         switch(action) {
             case "PAGE_INCREMENT":
+                // Send correct notification for MMM-pages
                 this.sendNotification("PAGE_INCREMENT");
+                Log.info("Sent PAGE_INCREMENT notification");
                 this.showNotification("Next Page", gesture);
                 break;
             case "PAGE_DECREMENT":
+                // Send correct notification for MMM-pages
                 this.sendNotification("PAGE_DECREMENT");
+                Log.info("Sent PAGE_DECREMENT notification");
                 this.showNotification("Previous Page", gesture);
                 break;
             default:
